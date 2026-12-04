@@ -3,28 +3,28 @@
   "attributo": "RS",
   "controparti": [
     {
-      "ndg": 565558981,
+      "ndg": "565558981",
       "tipoRapporto": "CL",
       "nome": "Mario",
       "cognome": "Rossi",
       "codiceFiscale": "RSSMRA80A01F205X",
       "partitaIva": null,
       "email": "mariorossi@gmail.com",
-      "telefono": 3357893457,
+      "telefono": "3357893457",
       "telefono2": null,
-      "cellulare": 3357893457
+      "cellulare": "3357893457"
     },
     {
-      "ndg": 763338986,
+      "ndg": "763338986",
       "tipoRapporto": "G1",
       "nome": "Paola",
       "cognome": "Bianchi",
       "codiceFiscale": "BNCPLA80A01F205C",
       "partitaIva": null,
       "email": "paolabianchi@gmail.com",
-      "telefono": 3927518842,
+      "telefono": "3927518842",
       "telefono2": null,
-      "cellulare": 3927518843
+      "cellulare": "3927518843"
     }
   ]
 }

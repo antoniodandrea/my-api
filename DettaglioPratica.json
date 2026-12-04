@@ -1,0 +1,29 @@
+{
+  "recuperoCrediti": true,
+  "stato": "40",
+  "attributo": "RS",
+  "dataLiquidazione": "2026-06-30",
+  "cro": "12345678901",
+  "tan": 5.11,
+  "taeg": 6.54,
+  "numeroTotaleRate": 24,
+  "dataPrimaScadenza": "2026-12-31",
+  "dataUltimaScadenza": "2027-03-31",
+  "maxiRata": {
+    "dataScadenza": "2027-03-31",
+    "importo": 7000,
+    "modalitaPagamento": "CD"
+  },
+  "certificazioneRecapiti": {
+    "cellulareCertificato": true,
+    "emailCertificata": true
+  },
+  "estrattoConto": {
+    "totaleScaduto": 3500,
+    "ammontareDaRestituire": 10000,
+    "dataUltimoIncasso": "2026-11-01",
+    "modalitaPagamentoUltimoIncasso": "CD",
+    "numeroRateResidue": 10,
+    "numeroRatePagate": 14
+  }
+}

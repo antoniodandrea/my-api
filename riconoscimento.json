@@ -10,8 +10,8 @@
       "codiceFiscale": "RSSMRA80A01F205X",
       "partitaIva": null,
       "email": "mariorossi@gmail.com",
-      "telefono": null,
-      "telefono2": null,
+      "telefono": "",
+      "telefono2": "",
       "cellulare": "3357893459"
     },
     {
@@ -22,8 +22,8 @@
       "codiceFiscale": "BNCPLA80A01F205C",
       "partitaIva": null,
       "email": "paolabianchi@gmail.com",
-      "telefono": null,
-      "telefono2": null,
+      "telefono": "",
+      "telefono2": "",
       "cellulare": "3357893457"
     }
   ]

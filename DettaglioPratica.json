@@ -1,5 +1,5 @@
 {
-  "recuperoCrediti": true,
+  "recuperoCrediti": false,
   "stato": "40",
   "attributo": "RS",
   "dataLiquidazione": "2026-06-30",
